@@ -1,5 +1,10 @@
 Welcome to the smrtprpty wiki!
 
-To
+Todo:
+Add to wiki
+Install colu
+Issue assets
+Reissue assets
+
 
 
