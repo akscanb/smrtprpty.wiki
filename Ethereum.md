@@ -6,7 +6,7 @@
 
 ### Light client
 
-Thus far, there is no light client implementation. In general a light client would keep track of block headers + logs that are of interest. The data involved is obviously higher than in Bitcoin (much faster block rate + bigger headers)
+Thus far, there is no light client implementation. In general a light client would keep track of block headers + logs that are of interest. The data involved is obviously higher than in Bitcoin (much faster block rate 17s instead of 10min + bigger headers ~500 bytes instead of 80 -> ~220 times bandwidth and storage (asymptotically) requirement than bitcoin)
 
 * https://github.com/ethereum/wiki/wiki/Light-client-protocol
 
