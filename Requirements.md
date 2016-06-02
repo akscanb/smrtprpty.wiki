@@ -1,6 +1,7 @@
 ### Smart Contracts
 
 * Token
+    * May be enable tokenholders to hand over voting rights to third parties (similar to liquid democracy)
 * Payments
 * Operator
 
