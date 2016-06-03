@@ -1,5 +1,6 @@
 ### Contract resources
 
+* Step by Step Towards Creating a Safe Smart Contract: https://eprint.iacr.org/2015/460.pdf (Based on Serpent instead of Solidity)
 * Token contracts: https://github.com/ConsenSys/Tokens
 * Slock.it contracts: https://github.com/slockit/smart-contract
 * The DAO contracts: https://github.com/slockit/DAO
