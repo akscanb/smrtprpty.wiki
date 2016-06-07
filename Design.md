@@ -20,4 +20,4 @@
   * Entrepreneur performs service on device
 * Something goes wrong
   * Entrepreneur steals service or good without paying
-  *Consumer stops paying
+  * Consumer stops paying
