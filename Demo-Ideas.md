@@ -16,3 +16,5 @@ Users purchase "light time".  The light turns on for the amount of time purchase
 A box of chargers in the atrium.  People can donate chargers, and by doing so, they become investors, and are rewarded with digital tokens.  People can pay to charge their phones.
 
 ## Screen for advertisements
+
+## Jukebox
